@@ -1,8 +1,8 @@
 # BendaharaKeluarga — Household Budget Site
 
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 [![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/kriptmwan/best-household-budget-site-20261126-1457-r2/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 [![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/kriptmwan/best-household-budget-site-20261126-1457-r2/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![entries](https://make.fun/badge/best-household-budget-site-20261126-1457/kriptmwan/best-household-budget-site-20261126-1457-r2/entries.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 
 **BendaharaKeluarga** is a household budget site for the Prasetyo family of Jakarta — a complete, working budgeting tool that runs entirely in the browser from static files, with no network request, no account, and no build step.
 
